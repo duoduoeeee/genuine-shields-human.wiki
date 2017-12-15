@@ -1,0 +1,1 @@
+bilibili、哔哩哔哩 are registered trademarks of Shanghai Huandian Information Technologies Co., Ltd, while 网易云音乐, 网易 and Netease are registered trademarks of Netease Co., Ltd.
